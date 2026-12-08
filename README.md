@@ -94,9 +94,17 @@ Project/
 
 ## Running the Pipeline in Terminal
 
-### 1. Run on Built-in Demonstration Data + Blind OOD Inference
+
+## Executing the Pipeline Through Terminal
+
+### 1. Run Using Sample Data with Additional OOD Testing
+
+To execute the pipeline with the provided synthetic datasets, use the following command in PowerShell:
+
 ```powershell
 python run_pipeline.py --data data/demo/demo_cesnet_synthetic.csv --ood-data data/demo/demo_iot23_synthetic.csv --epochs 15
+```
+
 ```
 
 ### 2. Run on Your Own Real Dataset (8 GB RAM Friendly)
