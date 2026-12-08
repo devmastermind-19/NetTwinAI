@@ -2,7 +2,7 @@
 
 A modular, reproducible terminal-based research replication framework implementing the methodology of:
 
-> **John Sengendo & Fabrizio Granelli (2026)**, *"From prediction to protection: A network digital twin framework for traffic monitoring and anomaly detection"*, *Computer Networks*, Vol. 282, 112250.
+> **John Sengendo and Fabrizio Granelli (2026)**, *"From prediction to protection: A network digital twin framework for traffic monitoring and anomaly detection"*, *Computer Networks*, Vol. 282, 112250.
 
 This pipeline executes completely from the command line (no web dashboard), printing structured metrics, original paper comparisons, anomaly detection results, and out-of-distribution (OOD) inference outputs directly to the terminal while saving trained models, experiment logs, Parquet caches, and CSV/PDF research reports.
 
