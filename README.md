@@ -8,7 +8,7 @@ This pipeline executes completely from the command line (no web dashboard), prin
 
 ---
 
-## Pipeline Workflow (Phases 1–7 in `run_pipeline.py`)
+## Pipeline Workflow  (Phases 1–7 in `run_pipeline.py`)
 
 ```text
 CSV Traffic Data
