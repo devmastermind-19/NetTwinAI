@@ -82,6 +82,14 @@ Project/
    ```
    All 14 tests verify chunked CSV/Parquet I/O, schema mapping, protocol aggregation, leakage-free train-only scaling, model training/persistence, all 5 anomaly types and 5 detectors, zero-denominator MAPE handling, paper benchmark integrity, experiment logging, CSV/PDF export, and the end-to-end CLI pipeline.
 
+### Windows Virtual Environment Setup
+
+    Create and activate a virtual environment before installing project dependencies:
+
+    py -m venv .venv
+    .venv\Scripts\activate
+    python -m pip install -r requirements.txt
+
 ---
 
 ## Running the Pipeline in Terminal
