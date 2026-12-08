@@ -107,12 +107,18 @@ python run_pipeline.py --data data/demo/demo_cesnet_synthetic.csv --ood-data dat
 
 ```
 
-### 2. Run on Your Own Real Dataset (8 GB RAM Friendly)
-You do **not** need to download multi-gigabyte archives (e.g., the full 40 GB CESNET archive). The original paper used a single 30,836-sample 10-minute slice; on an 8 GB RAM laptop, place a compact CSV subset in `data/raw/` such as:
-- **CESNET-TimeSeries24**: 1–2 individual institution/subnet 10-minute CSV files (~2–10 MB).
-- **UNSW-NB15**: `UNSW_NB15_training-set.csv` (~15 MB) / `UNSW_NB15_testing-set.csv` (~32 MB).
-- **CIC-IDS2017**: A single-day CSV (e.g., Friday DDoS ~70 MB).
-- **IoT-23**: A single scenario capture CSV for `--ood-data`.
+
+### 2. Using Your Own Dataset (Suitable for 8 GB RAM Systems)
+
+You don't need to download extremely large dataset archives, such as the complete 40 GB CESNET collection. The original research used a smaller 10-minute sample containing 30,836 records. For laptops with 8 GB RAM, it is recommended to use smaller CSV subsets placed inside `data/raw/`.
+
+Supported dataset options include:
+
+- **CESNET-TimeSeries24:** Use 1–2 CSV files representing individual institutions or subnets, approximately 2–10 MB each.
+- **UNSW-NB15:** Use the training file (~15 MB) or testing file (~32 MB).
+- **CIC-IDS2017:** Select a single day's traffic data, such as the Friday DDoS CSV (~70 MB).
+- **IoT-23:** Use an individual scenario capture CSV when providing data through `--ood-data`.
+
 
 Then execute:
 ```powershell
